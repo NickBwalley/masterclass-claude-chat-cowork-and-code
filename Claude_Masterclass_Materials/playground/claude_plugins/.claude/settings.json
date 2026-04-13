@@ -1,0 +1,8 @@
+{
+  "enabledPlugins": {
+    "playwright@claude-plugins-official": true,
+    "marketing@knowledge-work-plugins": true,
+    "ralph-loop@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true
+  }
+}

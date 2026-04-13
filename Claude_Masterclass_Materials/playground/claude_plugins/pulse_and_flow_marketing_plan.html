@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulse & Flow — Marketing Action Plan</title>
+  <style>
+    :root {
+      --terracotta: #C4622D;
+      --sage: #7A9E7E;
+      --cream: #F5F0E8;
+      --charcoal: #2C2C2C;
+      --warm-white: #FDFAF5;
+      --light-sage: #EAF0EA;
+      --light-terra: #FAF0EA;
+      --border: #DDD5C8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: var(--warm-white);
+      color: var(--charcoal);
+      line-height: 1.7;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--charcoal);
+      color: var(--cream);
+      padding: 60px 40px;
+      text-align: center;
+    }
+    header .studio-name {
+      font-size: 3rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+    }
+    header .tagline {
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--sage);
+      margin-top: 8px;
+      letter-spacing: 0.06em;
+    }
+    header .subtitle {
+      margin-top: 18px;
+      font-size: 0.9rem;
+      color: #AAA;
+      font-family: 'Helvetica Neue', sans-serif;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: var(--terracotta);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 22px;
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: background 0.2s;
+    }
+    nav a:hover { background: rgba(0,0,0,0.2); }
+
+    /* ── LAYOUT ── */
+    .container { max-width: 1100px; margin: 0 auto; padding: 60px 40px; }
+    .container + .container { padding-top: 0; }
+
+    section { margin-bottom: 70px; }
+
+    h2 {
+      font-size: 1.8rem;
+      color: var(--terracotta);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 30px;
+      font-family: 'Helvetica Neue', sans-serif;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    h3 {
+      font-size: 1.15rem;
+      color: var(--charcoal);
+      margin: 28px 0 10px;
+      font-family: 'Helvetica Neue', sans-serif;
+    }
+    p { margin-bottom: 14px; }
+    ul, ol { padding-left: 22px; margin-bottom: 14px; }
+    li { margin-bottom: 8px; }
+
+    /* ── CALLOUT BOXES ── */
+    .callout {
+      background: var(--light-terra);
+      border-left: 4px solid var(--terracotta);
+      padding: 18px 22px;
+      margin: 24px 0;
+      border-radius: 0 6px 6px 0;
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.95rem;
+    }
+    .callout.sage {
+      background: var(--light-sage);
+      border-left-color: var(--sage);
+    }
+    .callout strong { color: var(--terracotta); }
+    .callout.sage strong { color: var(--sage); }
+
+    /* ── POSITIONING TABLE ── */
+    .pos-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.88rem;
+    }
+    .pos-grid .cell {
+      padding: 14px 16px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .pos-grid .cell:nth-child(4n) { border-right: none; }
+    .pos-grid .header-row .cell {
+      background: var(--charcoal);
+      color: white;
+      font-weight: bold;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+    .pos-grid .cell.highlight {
+      background: var(--light-terra);
+      font-weight: 600;
+      color: var(--terracotta);
+    }
+    .pos-grid .cell.good::before { content: "✓ "; color: var(--sage); font-weight: bold; }
+    .pos-grid .cell.bad::before  { content: "✗ "; color: #C0392B; font-weight: bold; }
+
+    /* ── CONTENT CALENDAR ── */
+    .week-label {
+      background: var(--charcoal);
+      color: var(--cream);
+      padding: 10px 20px;
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 6px 6px 0 0;
+      margin-top: 30px;
+    }
+    .cal-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.84rem;
+    }
+    .cal-table th {
+      background: var(--terracotta);
+      color: white;
+      padding: 10px 14px;
+      text-align: left;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+    }
+    .cal-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .cal-table tr:nth-child(even) td { background: #FAFAFA; }
+    .cal-table tr:last-child td { border-bottom: none; }
+    .platform-ig {
+      display: inline-block;
+      background: var(--terracotta);
+      color: white;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+      margin-right: 4px;
+      white-space: nowrap;
+    }
+    .platform-li {
+      display: inline-block;
+      background: #0A66C2;
+      color: white;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+    }
+    .day-num {
+      font-weight: bold;
+      color: var(--terracotta);
+      font-size: 0.95rem;
+    }
+
+    /* ── QUICK WINS ── */
+    .win-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 20px;
+    }
+    .win-card {
+      background: var(--light-sage);
+      border: 1px solid var(--sage);
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .win-card .win-num {
+      font-size: 2.4rem;
+      font-weight: bold;
+      color: var(--sage);
+      font-family: 'Helvetica Neue', sans-serif;
+      line-height: 1;
+    }
+    .win-card h4 {
+      font-size: 1rem;
+      margin: 10px 0 8px;
+      font-family: 'Helvetica Neue', sans-serif;
+      color: var(--charcoal);
+    }
+    .win-card p {
+      font-size: 0.88rem;
+      margin-bottom: 0;
+    }
+
+    /* ── ACQUISITION CARDS ── */
+    .acq-list { counter-reset: acq; list-style: none; padding: 0; }
+    .acq-list li {
+      counter-increment: acq;
+      display: flex;
+      gap: 20px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .acq-list li:last-child { border-bottom: none; }
+    .acq-list li::before {
+      content: counter(acq);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 42px;
+      height: 42px;
+      background: var(--terracotta);
+      color: white;
+      border-radius: 50%;
+      font-family: 'Helvetica Neue', sans-serif;
+      font-weight: bold;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .acq-list li .acq-title {
+      font-weight: bold;
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 1rem;
+      color: var(--charcoal);
+      margin-bottom: 6px;
+    }
+
+    /* ── LANDING PAGE RECS ── */
+    .rec-list { counter-reset: rec; list-style: none; padding: 0; }
+    .rec-list li {
+      counter-increment: rec;
+      padding: 20px 20px 20px 70px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.92rem;
+    }
+    .rec-list li:last-child { border-bottom: none; }
+    .rec-list li::before {
+      content: counter(rec);
+      position: absolute;
+      left: 20px;
+      top: 20px;
+      width: 34px;
+      height: 34px;
+      background: var(--sage);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    .rec-list li strong { color: var(--terracotta); display: block; margin-bottom: 4px; }
+
+    /* ── COMPETITOR SCREENSHOTS ── */
+    .screenshot-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin-top: 20px;
+    }
+    .screenshot-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: white;
+    }
+    .screenshot-card img {
+      width: 100%;
+      display: block;
+      border-bottom: 1px solid var(--border);
+      max-height: 320px;
+      object-fit: cover;
+      object-position: top;
+    }
+    .screenshot-card .sc-body { padding: 18px; }
+    .screenshot-card .sc-brand {
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #999;
+      margin-bottom: 6px;
+    }
+    .screenshot-card h4 {
+      font-size: 1rem;
+      font-family: 'Helvetica Neue', sans-serif;
+      margin-bottom: 10px;
+    }
+    .screenshot-card ul {
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.84rem;
+      padding-left: 16px;
+    }
+    .screenshot-card li { margin-bottom: 5px; }
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-family: 'Helvetica Neue', sans-serif;
+      margin-right: 6px;
+      margin-bottom: 8px;
+    }
+    .tag.red { background: #FDECEA; color: #C0392B; }
+    .tag.green { background: var(--light-sage); color: #2D6A4F; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--charcoal);
+      color: #888;
+      text-align: center;
+      padding: 30px;
+      font-family: 'Helvetica Neue', sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+    }
+    footer span { color: var(--terracotta); }
+
+    @media (max-width: 768px) {
+      .pos-grid { grid-template-columns: 1fr 1fr; }
+      .win-cards { grid-template-columns: 1fr; }
+      .screenshot-grid { grid-template-columns: 1fr; }
+      header .studio-name { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header>
+  <div class="studio-name">Pulse &amp; Flow</div>
+  <div class="tagline">"Strength meets stillness"</div>
+  <div class="subtitle">Marketing Action Plan — Austin, TX &nbsp;·&nbsp; April 2026</div>
+</header>
+
+<!-- ══════════════ NAV ══════════════ -->
+<nav>
+  <a href="#positioning">Brand Positioning</a>
+  <a href="#calendar">Content Calendar</a>
+  <a href="#landing">Landing Page</a>
+  <a href="#acquisition">Customer Acquisition</a>
+  <a href="#quickwins">Quick Wins</a>
+  <a href="#competitors">Competitor Analysis</a>
+</nav>
+
+<div class="container">
+
+  <!-- ══════════════ 1. BRAND POSITIONING ══════════════ -->
+  <section id="positioning">
+    <h2>1. Brand Positioning</h2>
+
+    <div class="callout">
+      <strong>Core Positioning Statement:</strong><br>
+      Pulse &amp; Flow is Austin's only studio built for the complete athlete — where every HIIT session is paired with structured yoga recovery. We don't just train you harder; we train you smarter.
+    </div>
+
+    <h3>The Positioning Gap We Own</h3>
+    <p>Barry's owns <em>intensity</em>. Pure Barre owns <em>gentleness</em>. Orangetheory owns <em>data</em>. Nobody owns the <strong>full performance cycle</strong> — the push AND the restore. That's Pulse &amp; Flow's whitespace.</p>
+
+    <h3>How to Position Against Each Competitor</h3>
+
+    <div class="pos-grid">
+      <div class="header-row">
+        <div class="cell"></div>
+        <div class="cell">Their Claim</div>
+        <div class="cell">Their Gap</div>
+        <div class="cell">Our Counter-Position</div>
+      </div>
+      <div class="cell"><strong>Barry's</strong></div>
+      <div class="cell">"Best Workout in the World™"</div>
+      <div class="cell bad">No recovery. No Austin presence. Intimidating to newcomers.</div>
+      <div class="cell highlight">"We push as hard as Barry's — then we restore you. Austin's own."</div>
+
+      <div class="cell"><strong>Pure Barre</strong></div>
+      <div class="cell">"Small Movements. Full Body Benefits."</div>
+      <div class="cell bad">No intensity. One-dimensional. Franchise feel, no local soul.</div>
+      <div class="cell highlight">"Strength they don't offer. Stillness they forgot to include."</div>
+
+      <div class="cell"><strong>Orangetheory</strong></div>
+      <div class="cell">"More Life"</div>
+      <div class="cell bad">Data-driven but robotic. No recovery. Cookie-cutter nationwide.</div>
+      <div class="cell highlight">"Your body isn't a metric. It's a practice. Train it that way."</div>
+    </div>
+
+    <h3>Brand Voice &amp; Personality</h3>
+    <ul>
+      <li><strong>Energizing but grounded</strong> — not aggressive, not sleepy. The voice of someone who just crushed a run and sat down for meditation.</li>
+      <li><strong>Locally rooted</strong> — Austin references, Austin energy, Austin pride in every caption.</li>
+      <li><strong>Science-backed, human-felt</strong> — lead with the research on HIIT + recovery, but speak in human terms.</li>
+      <li><strong>Inclusive performance</strong> — not just for elite athletes. "You don't have to be the fastest in the room. You just have to show up."</li>
+    </ul>
+
+    <h3>Visual Identity Direction</h3>
+    <div class="callout sage">
+      <strong>Avoid red.</strong> Barry's and Pure Barre both use red/black or red/white. Stand apart with: <strong>Terracotta + Sage + Warm Cream</strong>. Earthy warmth signals Austin's outdoor culture, yoga's groundedness, and performance energy — all at once. You'll look instantly distinct on a shelf next to competitors.
+    </div>
+
+    <h3>Key Brand Messages (use in all channels)</h3>
+    <ol>
+      <li><strong>"The only Austin studio built for both."</strong> — primary differentiator</li>
+      <li><strong>"Train hard. Restore fully."</strong> — action-oriented version of tagline</li>
+      <li><strong>"Push hard in every class. Recover smarter after every class."</strong> — explains the format</li>
+      <li><strong>"Strength meets stillness."</strong> — the tagline, always in italics when possible</li>
+    </ol>
+  </section>
+
+  <!-- ══════════════ 2. CONTENT CALENDAR ══════════════ -->
+  <section id="calendar">
+    <h2>2. Four-Week Content Calendar</h2>
+    <p>One post per day. <span class="platform-ig">IG</span> = Instagram &nbsp;|&nbsp; <span class="platform-li">LI</span> = LinkedIn. Each day lists topic, angle, and suggested visual.</p>
+
+    <!-- WEEK 1 -->
+    <div class="week-label">Week 1 — Launch &amp; Introduce the Concept</div>
+    <table class="cal-table">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Platform</th>
+          <th>Topic</th>
+          <th>Angle</th>
+          <th>Suggested Visual</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="day-num">1</span><br>Mon</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Studio Launch Announcement</td>
+          <td>"Austin, we're here." — debut post, show the studio space. Hype the hybrid concept in 2 sentences.</td>
+          <td>High-energy photo of the studio floor with natural light. Warm tones. No one in frame.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">2</span><br>Tue</td>
+          <td><span class="platform-li">LI</span></td>
+          <td>Founder Story</td>
+          <td>"Why I built a studio that does both." Personal story connecting HIIT burnout to yoga's role in recovery and performance.</td>
+          <td>Founder headshot — natural, candid, mid-movement in the studio.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">3</span><br>Wed</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>The Science: HIIT + Recovery</td>
+          <td>"Your muscles grow in recovery, not during the workout." Short carousel with 3 slides explaining the science simply.</td>
+          <td>Carousel: Slide 1 — bold stat. Slide 2 — diagram. Slide 3 — CTA to book.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">4</span><br>Thu</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Austin Identity</td>
+          <td>"Built in Austin, for Austin." Shout out Austin fitness culture — outdoors, hill country, the city's grind-and-chill duality.</td>
+          <td>Aerial or street-level Austin shot (Barton Springs, South Congress) with branded text overlay.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">5</span><br>Fri</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Class Format Explainer</td>
+          <td>"Here's what a Pulse &amp; Flow class actually looks like." Reel: 30-second walkthrough of one class — HIIT segment → recovery segment.</td>
+          <td>Short Reel showing the contrast: intense HIIT moment → calm yoga pose. Same person, same class.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">6</span><br>Sat</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Weekend Motivation</td>
+          <td>"The best thing you can do for Monday is show up on Saturday." Punchy single-image motivational post.</td>
+          <td>Bold typographic quote on terracotta/sage background.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">7</span><br>Sun</td>
+          <td><span class="platform-li">LI</span></td>
+          <td>Thought Leadership: Recovery Is a Competitive Edge</td>
+          <td>Professional angle: "The highest-performing teams I know take recovery as seriously as training. Your body is no different." Targets Austin professionals.</td>
+          <td>Clean text post with one supporting data point. No image needed.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- WEEK 2 -->
+    <div class="week-label">Week 2 — Education &amp; Community Building</div>
+    <table class="cal-table">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Platform</th>
+          <th>Topic</th>
+          <th>Angle</th>
+          <th>Suggested Visual</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="day-num">8</span><br>Mon</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Member Spotlight #1</td>
+          <td>"Meet [Name], a software engineer who found the balance between pushing limits and recovering well." Real human story.</td>
+          <td>Candid portrait of member in the studio. Quote overlay.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">9</span><br>Tue</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Myth-Bust: "Yoga is just stretching"</td>
+          <td>"Myth: Yoga is just stretching. Reality: here's what it actually does to your nervous system after HIIT." Quick-hit educational carousel.</td>
+          <td>Carousel: 5 slides — each busts one myth with one fact.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">10</span><br>Wed</td>
+          <td><span class="platform-li">LI</span></td>
+          <td>The Burnout–Fitness Connection</td>
+          <td>"Austin's busy professionals are overtrained and underrecovered. Here's what I see at the studio." Relatable, data-backed, solution-forward.</td>
+          <td>Text-first post with a simple statistic in bold.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">11</span><br>Thu</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Local Austin Collab Tease</td>
+          <td>"We're partnering with someone Austin knows well. Hint: they make the best [coffee/kombucha/smoothie] in the city." Builds anticipation.</td>
+          <td>Flat lay of collab product with a Pulse &amp; Flow branded item alongside.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">12</span><br>Fri</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Free First Class CTA</td>
+          <td>"Your first class is on us. No catch. Just come move." Direct, warm, zero friction offer. Link in bio.</td>
+          <td>Bright, welcoming studio shot. Smiling instructor. CTA text overlay.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">13</span><br>Sat</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Behind the Scenes: Instructor Prep</td>
+          <td>"What goes into designing a class that pushes you AND restores you." Shows craft and expertise.</td>
+          <td>Reel: instructor building a playlist, writing a flow sequence, prepping the space.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">14</span><br>Sun</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Sunday Reset Ritual</td>
+          <td>"Sunday isn't for doing nothing. It's for restoring deliberately." Connects yoga recovery to the week ahead.</td>
+          <td>Soft, calm studio photo — yoga mats laid out, morning light, candle.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- WEEK 3 -->
+    <div class="week-label">Week 3 — Social Proof &amp; Deepening Value</div>
+    <table class="cal-table">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Platform</th>
+          <th>Topic</th>
+          <th>Angle</th>
+          <th>Suggested Visual</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="day-num">15</span><br>Mon</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Review / Testimonial Carousel</td>
+          <td>First real member feedback. 3–5 quotes from early attendees. Let their words do the selling.</td>
+          <td>Carousel: each slide = one quote, member first name, terracotta background.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">16</span><br>Tue</td>
+          <td><span class="platform-li">LI</span></td>
+          <td>Why Boutique Fitness Is Winning</td>
+          <td>"The big gym chains are dying. Here's why Austin's boutique scene is thriving — and what that means for you." Thought leadership + subtle brand tie-in.</td>
+          <td>Industry stat image or text-only long-form post.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">17</span><br>Wed</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>"A day in your body" — sample class walkthrough</td>
+          <td>Minute-by-minute narrative of what one Pulse &amp; Flow class feels like. Written as a 2nd-person story.</td>
+          <td>10-slide carousel — each slide is one moment of the class (warm-up → HIIT peak → yoga descent).</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">18</span><br>Thu</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Austin Neighborhood Shoutout</td>
+          <td>"This one's for the East Austin crew / South Congress locals / Domain professionals." Localized post series — run one per neighborhood.</td>
+          <td>Neighborhood-specific background. Landmarks. Branded text.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">19</span><br>Fri</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Contrast: "Before Pulse &amp; Flow vs. After"</td>
+          <td>"Before: leaving every workout sore, tight, and exhausted. After: leaving feeling worked AND whole." Relatable before/after — not physical transformation, but a feeling transformation.</td>
+          <td>Split-image or two-panel graphic — exhausted face vs. calm confident face.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">20</span><br>Sat</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Instructor Feature</td>
+          <td>"Meet [Instructor Name]. Former [marathoner/dancer/etc.] and the person who will humble you with a burpee and then breathe you back to life." Personality-driven.</td>
+          <td>Fun, dual-action photo: instructor mid-HIIT move AND in a yoga pose. Side by side.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">21</span><br>Sun</td>
+          <td><span class="platform-li">LI</span></td>
+          <td>Lessons from 3 weeks of opening</td>
+          <td>"What we've learned in our first three weeks running Pulse &amp; Flow." Vulnerability + business insight. Humanizes the brand for a professional audience.</td>
+          <td>Candid founder photo. Long-form text post.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- WEEK 4 -->
+    <div class="week-label">Week 4 — Convert &amp; Retain</div>
+    <table class="cal-table">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Platform</th>
+          <th>Topic</th>
+          <th>Angle</th>
+          <th>Suggested Visual</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="day-num">22</span><br>Mon</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Membership Launch (or Intro Offer)</td>
+          <td>"The founding member rate goes away Friday." Create urgency around a founding member price. Early adopter framing.</td>
+          <td>Clean pricing graphic with terracotta/sage palette. Limited spots language.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">23</span><br>Tue</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>FAQ Carousel</td>
+          <td>"Answering the questions you've been DMing us." Removes friction for fence-sitters. Address: first-timer anxiety, pricing, fitness levels, parking.</td>
+          <td>Carousel: Q&amp;A format, one question per slide. Warm brand colors.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">24</span><br>Wed</td>
+          <td><span class="platform-li">LI</span></td>
+          <td>Bring Your Team to a Class</td>
+          <td>"The best team offsite in Austin doesn't involve a conference room." Corporate wellness / team booking pitch. Targets Austin tech and startup scene.</td>
+          <td>Group class photo. Energy and laughter visible.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">25</span><br>Thu</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>The "Why Both" Video</td>
+          <td>30-second Reel: "Every studio in Austin does one or the other. We do both — and here's why that changes everything."</td>
+          <td>Fast-cut Reel: HIIT clip → yoga clip → member smile → CTA slide.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">26</span><br>Fri</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Referral CTA</td>
+          <td>"Bring a friend to your next class — their first session is free." Word-of-mouth engine activation.</td>
+          <td>Two people working out together. Tagline overlay: "Move together."</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">27</span><br>Sat</td>
+          <td><span class="platform-ig">IG</span></td>
+          <td>Community Recap / Month 1 Milestone</td>
+          <td>"One month. [X] members. [X] classes. [X] people who left feeling strong AND restored." Celebrate the community.</td>
+          <td>Collage of the month: candid moments, smiling members, packed classes.</td>
+        </tr>
+        <tr>
+          <td><span class="day-num">28</span><br>Sun</td>
+          <td><span class="platform-li">LI</span> <span class="platform-ig">IG</span></td>
+          <td>Gratitude + Forward Look</td>
+          <td>"Month one is done. Here's what's coming next." Announce what's new in month two (new class type, new instructor, collab event). Builds ongoing engagement.</td>
+          <td>Founder video message to camera. Authentic, 60 seconds.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ══════════════ 3. LANDING PAGE ══════════════ -->
+  <section id="landing">
+    <h2>3. Landing Page Recommendations</h2>
+    <p>Based on competitor UX gaps and what works across both sites, here are 7 specific improvements for the Pulse &amp; Flow website:</p>
+
+    <ol class="rec-list">
+      <li>
+        <strong>Hero Section: Lead with the Differentiator, Not the Name</strong>
+        Barry's leads with "TRY THE BEST WORKOUT IN THE WORLD™" — a bold claim, not just a brand name. Your hero headline should immediately answer: "What makes this different?" Suggested headline: <em>"Austin's Only Studio That Pushes You Hard and Restores You Fully — In Every Single Class."</em> Make it impossible to misunderstand what you do.
+      </li>
+      <li>
+        <strong>Free First Class CTA in the Top Navigation Bar</strong>
+        Pure Barre runs a persistent "free barre class" offer in their top bar. Steal this mechanic: a slim top bar on every page that says <em>"Your first class is free → Book now"</em> in terracotta. It keeps the conversion offer always visible without cluttering your hero.
+      </li>
+      <li>
+        <strong>A "How It Works" Section (The Class Arc)</strong>
+        Neither competitor explains their class format before you book. Add a 3-step visual section: <em>① Pulse — 40 minutes of HIIT · ② Flow — 20 minutes of yoga recovery · ③ Leave feeling strong and restored.</em> This removes first-timer anxiety and communicates your unique format at a glance.
+      </li>
+      <li>
+        <strong>Fix the Membership/Pricing Page — Make It One Click From Home</strong>
+        Pure Barre's membership page is a 404. Barry's buries pricing behind country selection. Your pricing should be one click from the homepage, clearly labeled, and show 2–3 simple tier options (Drop-in, Intro Pack, Monthly Membership). No country dropdowns. No gated pricing.
+      </li>
+      <li>
+        <strong>Add a "Why It Works" Science Section</strong>
+        Barry's claims "It's science, and it works" but never explains it. Add a short section with 2–3 research-backed statements about HIIT + yoga recovery (reduced cortisol, improved gains, injury prevention). Link to sources. This builds credibility with Austin's educated professional audience and differentiates you from hype-only competitors.
+      </li>
+      <li>
+        <strong>Austin-Specific Location Context</strong>
+        Neither competitor speaks to Austin at all. Your location page should include neighborhood references, parking info, nearby landmarks, and a sentence about why Austin inspired the studio. Make people feel like this was built for <em>their</em> city.
+      </li>
+      <li>
+        <strong>Video Testimonials Above the Fold on the Homepage</strong>
+        Pure Barre uses text testimonials — effective but weak. Add a 60–90 second autoplay (muted) video compilation of real members describing the feeling of a Pulse &amp; Flow class. The contrast between HIIT intensity and yoga calm is cinematic. Show it. Neither competitor does this, and it's your most powerful conversion asset.
+      </li>
+    </ol>
+  </section>
+
+  <!-- ══════════════ 4. CUSTOMER ACQUISITION ══════════════ -->
+  <section id="acquisition">
+    <h2>4. Customer Acquisition</h2>
+    <p>Five creative, organic strategies that neither Barry's nor Pure Barre are doing in Austin:</p>
+
+    <ul class="acq-list">
+      <li>
+        <div>
+          <div class="acq-title">The "Desk-to-Dumbbell" Austin Tech Partnership</div>
+          <p>Partner directly with 3–5 Austin tech companies or startups (Canva, Indeed, Tesla, Dell, VRBO, etc.) to offer a corporate wellness perk: one free Pulse &amp; Flow class per employee per month. Companies pay a flat monthly rate; you get a built-in pipeline of exactly your target audience — busy Austin professionals aged 25–45. Pitch it as a benefit, not a gym discount. Neither Barry's nor Pure Barre has an Austin corporate presence to compete with.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="acq-title">The "Recover with Us" Collab with Austin Running Clubs</div>
+          <p>Austin has a massive running culture (Austin Marathon, various track clubs, trail runners). Partner with local running clubs to offer a post-long-run yoga recovery session — free for club members, one time. Runners chronically underrecovery. You solve their exact problem. This is word-of-mouth gold in a tight-knit community. Neither Barry's nor Pure Barre markets to runners.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="acq-title">Host a Monthly "First Fridays" Free Community Class</div>
+          <p>Every first Friday of the month, open your doors for a free 45-minute community class — full HIIT + recovery format. No sign-up required, just show up. Promote it on Eventbrite, Meetup, and Austin Reddit. This builds neighborhood awareness, gives fence-sitters a zero-risk entry point, and creates an "event" that people tell friends about. Competitors rely entirely on paid discovery; you generate organic buzz through community hospitality.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="acq-title">The "Stress Season" Campaign Targeting Austin Professionals</div>
+          <p>Time a targeted campaign around Austin's known stress peaks: SXSW prep (February–March), Q2 end, back-to-school (August). Run Instagram posts and local flyers with the message: <em>"Tax season hits different when you have a recovery protocol."</em> This hyper-local, hyper-timely messaging is something no national chain can authentically replicate. Makes you feel like you know Austin's calendar.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="acq-title">Referral-Fueled "Bring Your Burnout Buddy" Program</div>
+          <p>Create a named referral program: "Bring Your Burnout Buddy." When a member brings a friend who completes their first class, both get one free class credit. The name is memorable, self-explanatory, and perfectly resonant with Austin professionals who are already talking about burnout. Neither competitor has a personality-driven referral mechanic — theirs are generic "refer a friend" offers. Yours tells a story.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ══════════════ 5. QUICK WINS ══════════════ -->
+  <section id="quickwins">
+    <h2>5. Quick Wins — This Week</h2>
+
+    <div class="win-cards">
+      <div class="win-card">
+        <div class="win-num">01</div>
+        <h4>Post Your Origin Story on Instagram &amp; LinkedIn</h4>
+        <p>Write a genuine 150-word founder post: why you built this, what problem you saw, and what Austin deserves. This one post establishes your voice, humanizes the brand, and gives followers a reason to root for you — before they ever step foot in the studio. No ad budget required. Takes 30 minutes.</p>
+      </div>
+      <div class="win-card">
+        <div class="win-num">02</div>
+        <h4>Claim &amp; Fully Complete Your Google Business Profile</h4>
+        <p>Both competitors have weak or incomplete Austin Google presence. Set up your Google Business Profile today with: studio photos, hours, your exact differentiator in the description, and a "Book a Class" link. This is free, takes 45 minutes, and is the #1 driver of local search discovery for boutique fitness. Anyone Googling "fitness studio Austin TX" needs to find you.</p>
+      </div>
+      <div class="win-card">
+        <div class="win-num">03</div>
+        <h4>Email 10 Potential Corporate Partners</h4>
+        <p>Identify 10 Austin companies with 50–500 employees within a 5-mile radius. Send a short, personal email introducing Pulse &amp; Flow and offering their team a free group class (up to 15 people) to experience the format. This takes one afternoon, costs nothing, and a single yes creates a recurring revenue stream and word-of-mouth within that company immediately.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ 6. COMPETITOR SCREENSHOTS ══════════════ -->
+  <section id="competitors">
+    <h2>6. Competitor Website Analysis</h2>
+    <p>Screenshots captured April 13, 2026 via live site research using Playwright browser automation.</p>
+
+    <div class="screenshot-grid">
+
+      <div class="screenshot-card">
+        <img src="barrys_homepage.png" alt="Barry's Homepage" />
+        <div class="sc-body">
+          <div class="sc-brand">Competitor 1</div>
+          <h4>Barry's — barrys.com</h4>
+          <div>
+            <span class="tag green">Hero: "Best Workout in the World™"</span>
+            <span class="tag red">No Austin location</span>
+            <span class="tag red">Zero recovery component</span>
+          </div>
+          <ul>
+            <li><strong>Colors:</strong> Deep red, black, white — aggressive, intimidating</li>
+            <li><strong>CTAs:</strong> "BOOK NOW" + "BUY CLASSES" (dual nav CTAs)</li>
+            <li><strong>Strengths:</strong> Elite brand confidence, loyalty program, digital app (Barry's X)</li>
+            <li><strong>Weaknesses:</strong> No Austin presence, no recovery offering, frightening to beginners</li>
+            <li><strong>Austin status:</strong> Austin is in their newsletter region list — possible future expansion</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="screenshot-card">
+        <img src="barrys_pricing.png" alt="Barry's Pricing Page" />
+        <div class="sc-body">
+          <div class="sc-brand">Competitor 1 — Pricing</div>
+          <h4>Barry's — Buy Classes Page</h4>
+          <div>
+            <span class="tag red">Gated behind country selection</span>
+            <span class="tag green">Tiered class packs</span>
+          </div>
+          <ul>
+            <li>Pricing requires selecting country before seeing any numbers</li>
+            <li>Intro 3-class pack with Fuel Bar bonus — good first-timer hook</li>
+            <li>No visible monthly membership option on first view</li>
+            <li><strong>Opportunity for Pulse &amp; Flow:</strong> Show clear, simple pricing with one click</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="screenshot-card">
+        <img src="purebarre_homepage.png" alt="Pure Barre Homepage" />
+        <div class="sc-body">
+          <div class="sc-brand">Competitor 2</div>
+          <h4>Pure Barre — purebarre.com</h4>
+          <div>
+            <span class="tag green">Free class CTA in top bar</span>
+            <span class="tag green">Inclusive messaging</span>
+            <span class="tag red">Membership page is a 404</span>
+          </div>
+          <ul>
+            <li><strong>Colors:</strong> Red, white, light neutrals — softer and more feminine</li>
+            <li><strong>Hero:</strong> "The Best Full Body Workout" + "lift. tone. burn."</li>
+            <li><strong>Tagline:</strong> "Small Movements. Full Body Benefits." — very clear value prop</li>
+            <li><strong>Weaknesses:</strong> No HIIT, generic franchise feel, broken membership page, broken Austin search</li>
+            <li><strong>Austin status:</strong> Franchise locations likely exist but search UX is broken</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="screenshot-card">
+        <img src="purebarre_austin.png" alt="Pure Barre Austin Search" />
+        <div class="sc-body">
+          <div class="sc-brand">Competitor 2 — Austin Search</div>
+          <h4>Pure Barre — Location Search (Austin, TX)</h4>
+          <div>
+            <span class="tag red">Map renders wrong geography</span>
+            <span class="tag red">No Austin-specific content</span>
+          </div>
+          <ul>
+            <li>Austin location search loaded but map displayed Nebraska geography — broken UX</li>
+            <li>No Austin-specific landing page, no local identity whatsoever</li>
+            <li>Tagline visible in footer: "lift. tone. burn." — consistent brand</li>
+            <li><strong>Opportunity for Pulse &amp; Flow:</strong> Own Austin with a genuinely local brand voice</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="callout sage" style="margin-top:30px;">
+      <strong>Key Competitive Insight:</strong> Both national brands use red as their primary color and neither speaks to Austin at all. The opportunity for Pulse &amp; Flow is not just a format gap (HIIT + recovery) — it's a <em>brand gap</em>. A locally-rooted studio with a warm, distinct visual identity (terracotta, sage, cream) will stand apart visually and emotionally from day one.
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>Pulse &amp; Flow Studio &nbsp;·&nbsp; Austin, TX &nbsp;·&nbsp; <span>"Strength meets stillness"</span></p>
+  <p style="margin-top:8px;">Marketing Action Plan — Generated April 13, 2026</p>
+</footer>
+
+</body>
+</html>
