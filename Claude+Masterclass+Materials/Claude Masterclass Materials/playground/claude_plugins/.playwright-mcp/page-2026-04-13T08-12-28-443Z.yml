@@ -1,0 +1,281 @@
+- generic [active] [ref=e1]:
+  - dialog "Cookie banner" [ref=e2]:
+    - generic [ref=e3]:
+      - paragraph [ref=e6]:
+        - text: This website uses tracking technologies (collectively, “cookies”) to share your personal information with our affiliates, partners, and service providers to personalize your experience on our Online Services, including analyzing and tracking your activities on our websites, and to tailor advertising to your interests. Choosing to reject some or all cookies may impact your experience. Please see our
+        - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+          - /url: https://www.purebarre.com/privacy-policy
+        - text: for more information.
+      - generic [ref=e9]:
+        - button "Customize Cookies" [ref=e10] [cursor=pointer]
+        - generic [ref=e11]:
+          - button "Accept All Cookies" [ref=e12] [cursor=pointer]
+          - button "Reject All Cookies" [ref=e13] [cursor=pointer]
+  - generic [ref=e15]:
+    - navigation [ref=e20]:
+      - list [ref=e22]:
+        - listitem [ref=e23]:
+          - link "find a location near you" [ref=e26] [cursor=pointer]:
+            - /url: https://www.purebarre.com/location-search
+    - navigation "primary navigation" [ref=e31]:
+      - generic [ref=e33]:
+        - link "Pure Barre Logo-1" [ref=e34] [cursor=pointer]:
+          - /url: /
+          - img "Pure Barre Logo-1" [ref=e35]
+        - button "Open or close navigation bar by clicking this button" [ref=e36]
+        - link "free barre class" [ref=e41] [cursor=pointer]:
+          - /url: https://lp.purebarre.com/try?clubready_referraltypeid=129043&clubready_referraltypeid_ca=129044&amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+  - generic [ref=e45]:
+    - main:
+      - generic [ref=e47]:
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - generic:
+              - img "Pure Barre Group Fitness Studio Class Mobile"
+          - generic [ref=e63]:
+            - heading "The Best Full Body Workout" [level=1] [ref=e65]
+            - paragraph [ref=e67]: A fusion of Pilates, yoga and ballet, Pure Barre is a low impact, full body workout for everybody.
+            - link "Free Barre Class" [ref=e69] [cursor=pointer]:
+              - /url: https://lp.purebarre.com/try?clubready_referraltypeid=129043&clubready_referraltypeid_ca=12904&amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+        - generic [ref=e77]:
+          - paragraph [ref=e78]: Try A Free Barre Class!
+          - link "Book Now" [ref=e80] [cursor=pointer]:
+            - /url: https://lp.purebarre.com/try?clubready_referraltypeid=129043&clubready_referraltypeid_ca=129044&amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - heading "Pure Barre Beginner?" [level=2] [ref=e89]
+            - generic [ref=e90]: Immerse yourself in the Pure Barre Experience and explore the benefits of our low-impact, high-intensity workout. Target every major muscle group in 50 minutes or less in a safe, low-impact manner through controlled, purposeful movements.
+          - generic [ref=e97]:
+            - generic [ref=e98]: The Pure Barre Experience
+            - generic [ref=e99]:
+              - paragraph [ref=e100]: Pure Barre’s innovative technique improves strength, endurance, flexibility, and balance. Our certified teachers will guide you through our four unique class formats inspired by yoga, Pilates and ballet.
+              - paragraph [ref=e101]
+              - paragraph [ref=e102]: Each class features musically-driven choreography for a fresh and effective full-body workout that benefits clients at every fitness level, and protects your joints from injury while you strengthen and tone your entire body.
+            - generic [ref=e103]: Watch Video
+        - generic [ref=e111]:
+          - img "Pure Barre App" [ref=e113]
+          - generic [ref=e117]:
+            - heading [level=2]
+            - heading "Download Our App" [level=1] [ref=e118]
+            - paragraph [ref=e119]
+            - generic [ref=e120]: Create a new account or log in to book classes, set fitness goals, and track your workouts.
+            - generic [ref=e121]:
+              - link "Android-Download-Logo-USE" [ref=e122] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.xponential.purebarre&amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+                - img "Android-Download-Logo-USE" [ref=e123]
+              - link "Download our iPhone App on Apple Store" [ref=e124] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/pure-barre/id1472033168?amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+                - img "Download our iPhone App on Apple Store" [ref=e125]
+        - generic [ref=e130]:
+          - generic [ref=e133]:
+            - heading [level=2]
+            - heading "Small Movements. Full Body Benefits." [level=1] [ref=e134]
+            - paragraph [ref=e135]
+            - paragraph [ref=e137]: Pure Barre is a full-body workout that transforms you physically and mentally. Our musically driven group classes focus on low-impact, high-intensity movements that strengthen and tone your body in 50 minutes or less.
+            - link "Free Barre Class" [ref=e139] [cursor=pointer]:
+              - /url: https://lp.purebarre.com/free-barre-class?offer_id=try-an-intro-class-for-free&booking=1&clubready_referraltypeid=105159&amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+          - generic [ref=e140]:
+            - generic:
+              - img "Fitness class using resistance straps"
+        - generic [ref=e144]:
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - generic [ref=e150]: Your Nearest Location
+              - generic [ref=e153]: Searching...
+            - heading "Find a Location" [level=2] [ref=e154]
+            - generic [ref=e155]:
+              - link "Book This Studio" [ref=e156] [cursor=pointer]:
+                - /url: "#"
+              - link "All Studios" [ref=e157] [cursor=pointer]:
+                - /url: /location-search
+          - generic [ref=e158]:
+            - generic:
+              - img "Front desk at Pure Barre studio"
+        - generic [ref=e160]:
+          - text: Save ~30%* if you qualify to pay with HSA/FSA - Learn More Through
+          - link "Truemed" [ref=e161] [cursor=pointer]:
+            - /url: https://www.truemed.com/pure-barre?amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+            - generic [ref=e162]: Truemed
+        - generic [ref=e167]:
+          - generic [ref=e170]:
+            - heading "Pure Barre Beginner?" [level=2] [ref=e171]
+            - generic [ref=e172]: Prepare for your first class.
+            - link "Get Started" [ref=e174] [cursor=pointer]:
+              - /url: https://www.purebarre.com/new-to-barre
+          - generic [ref=e175]:
+            - generic:
+              - img "Instructor helping student in class"
+        - generic [ref=e182]:
+          - generic [ref=e184]:
+            - heading [level=2]
+            - heading "Our Barre Classes" [level=1] [ref=e185]
+            - generic [ref=e186]: Pure Barre offers four group classes with unique full-body workouts focused on low-impact, high-intensity movements that lift and tone muscles and improve strength, agility, and flexibility for everybody.
+          - generic [ref=e189]:
+            - generic [ref=e194]:
+              - heading [level=2] [ref=e195]: Pure Barre Define™
+              - generic [ref=e196]: Pure Barre Define™ fuses concepts from our classic barre technique with weight-based strength training to develop muscular strength and power. In 50 minutes, you will experience the best of our Pure Barre technique fundamentals combined with additional dumbbell training in functional movements to enhance muscular definition and build confidence in your form.
+            - tabpanel [ref=e197]:
+              - generic [ref=e200]:
+                - generic [ref=e201]:
+                  - heading "Pure Barre Classic™" [level=2] [ref=e202]
+                  - generic [ref=e203]: Pure Barre Classic™ is our original barre class. Our proprietary technique is the fastest, most effective full-body workout. For 50 minutes, you will be guided through a series of low-impact, small movements designed to improve your flexibility while strengthening and toning your entire body.
+                - generic:
+                  - img "Group doing plank exercise at Pure Barre"
+            - tabpanel [ref=e204]:
+              - generic [ref=e207]:
+                - generic [ref=e208]:
+                  - heading [level=2] [ref=e209]: Pure Barre Align™
+                  - generic [ref=e210]: Pure Barre Align™ combines our classic strength-building barre technique with a unique emphasis on flexibility and balance training to deliver a restorative full body workout. In 50 minutes, you will focus on various flows of stretching to increase your joint mobility, while building muscular strength and stability.
+                - generic:
+                  - img
+            - tabpanel [ref=e211]:
+              - generic [ref=e214]:
+                - generic [ref=e215]:
+                  - heading [level=2] [ref=e216]: Pure Barre Empower™
+                  - generic [ref=e217]: Pure Barre Empower™ is our fusion workout of Classic Pure Barre and high-intensity interval training designed to elevate your heart rate, build strength, and increase your metabolism. For 45 minutes, you’ll use dynamic movements with ankle weights and a plyometric platform to target different muscle groups simultaneously.
+                - generic:
+                  - img
+            - tabpanel [ref=e218]:
+              - generic [ref=e222]:
+                - heading [level=2] [ref=e223]: Pure Barre Define™
+                - generic [ref=e224]: Pure Barre Define™ fuses concepts from our classic barre technique with weight-based strength training to develop muscular strength and power. In 50 minutes, you will experience the best of our Pure Barre technique fundamentals combined with additional dumbbell training in functional movements to enhance muscular definition and build confidence in your form.
+            - generic [ref=e228]:
+              - generic [ref=e229]:
+                - heading [level=2] [ref=e230]: Pure Barre Classic™
+                - generic [ref=e231]: Pure Barre Classic™ is our original barre class. Our proprietary technique is the fastest, most effective full-body workout. For 50 minutes, you will be guided through a series of low-impact, small movements designed to improve your flexibility while strengthening and toning your entire body.
+              - generic:
+                - img
+            - generic [ref=e235]:
+              - generic [ref=e236]:
+                - heading [level=2] [ref=e237]: Pure Barre Align™
+                - generic [ref=e238]: Pure Barre Align™ combines our classic strength-building barre technique with a unique emphasis on flexibility and balance training to deliver a restorative full body workout. In 50 minutes, you will focus on various flows of stretching to increase your joint mobility, while building muscular strength and stability.
+              - generic:
+                - img
+            - generic [ref=e242]:
+              - generic [ref=e243]:
+                - heading [level=2] [ref=e244]: Pure Barre Empower™
+                - generic [ref=e245]: Pure Barre Empower™ is our fusion workout of Classic Pure Barre and high-intensity interval training designed to elevate your heart rate, build strength, and increase your metabolism. For 45 minutes, you’ll use dynamic movements with ankle weights and a plyometric platform to target different muscle groups simultaneously.
+              - generic:
+                - img
+            - generic [ref=e250]:
+              - heading [level=2] [ref=e251]: Pure Barre Define™
+              - generic [ref=e252]: Pure Barre Define™ fuses concepts from our classic barre technique with weight-based strength training to develop muscular strength and power. In 50 minutes, you will experience the best of our Pure Barre technique fundamentals combined with additional dumbbell training in functional movements to enhance muscular definition and build confidence in your form.
+          - tablist [ref=e255]:
+            - tab "1 of 4" [selected] [ref=e256]: "1"
+            - tab "2 of 4" [ref=e257]: "2"
+            - tab "3 of 4" [ref=e258]: "3"
+            - tab "4 of 4" [ref=e259]: "4"
+        - generic [ref=e270]:
+          - tabpanel [ref=e271]:
+            - generic [ref=e273]:
+              - img [ref=e275]
+              - generic [ref=e277]:
+                - heading [level=2] [ref=e278]: what our members say
+                - paragraph [ref=e279]: "Community: Foundations is a great class for everyone because it's the framework of the Pure Barre technique. It's an opportunity to begin to understand what you're doing, with others who are willing to grow together in that environment. As a teacher, each class is a new opportunity to be inspired by the clients, and for me to inspire them."
+                - generic [ref=e280]: Dominique C.
+          - tabpanel [ref=e281]:
+            - generic [ref=e283]:
+              - img "Pure Barre member Sallie D." [ref=e285]
+              - generic [ref=e287]:
+                - heading "what our members say" [level=2] [ref=e288]
+                - paragraph [ref=e289]: "Body Transformation: After I joined Pure Barre, I felt a real change in my physique. I felt stronger, my muscles were longer. I had more energy and just knew that I'd found the perfect workout for me. I've been doing this for 8 years because it works for me! I would recommend Pure Barre to anyone. It's got something for everyone. The teachers will work with you to make sure you're doing what you should be doing for YOU!"
+                - generic [ref=e290]: Sallie D.
+                - list [ref=e291]:
+                  - listitem [ref=e292]:
+                    - button "1" [ref=e293]
+                  - listitem [ref=e294]:
+                    - button "2" [ref=e295]
+                  - listitem [ref=e296]:
+                    - button "3" [ref=e297]
+                  - listitem [ref=e298]:
+                    - button "4" [ref=e299]
+          - tabpanel [ref=e300]:
+            - generic [ref=e302]:
+              - img [ref=e304]
+              - generic [ref=e306]:
+                - heading [level=2] [ref=e307]: what our members say
+                - paragraph [ref=e308]: "Physical & Mental Health: I found Pure Barre 5 years ago. I decided to take a class and it changed my life. I started seeing a transformation in my body very fast. I actually took Pure Barre through two of my pregnancies and it helped me a lot, to lose baby weight and get back to where I was before. I've invited friends to Pure Barre and they love it too. Every time I bring a friend to class, they join!"
+                - generic [ref=e309]: Karla C.
+          - tabpanel [ref=e310]:
+            - generic [ref=e312]:
+              - img [ref=e314]
+              - generic [ref=e316]:
+                - heading [level=2] [ref=e317]: what our members say
+                - paragraph [ref=e318]: I'm not a novice to exercise, especially to combat my worsening scoliosis. After a few weeks of taking Pure Barre, I felt I was holding myself upright with greater ease. One morning recently, my sister-in-law said that I looked taller, straighter, not so hunched over. Wait. What?!!!To have confirmation of visible change was truly a defining moment for me. Thank you to everyone at Pure Barre for the camaraderie, the challenges and encouragement in every workout (and in every sign!) and for making this northern girl feel welcome.
+                - generic [ref=e319]: Denise P.
+  - contentinfo [ref=e326]:
+    - generic [ref=e328]:
+      - generic [ref=e329]: Sign-up for Offers & Updates!
+      - generic [ref=e332]:
+        - generic [ref=e333]:
+          - generic [ref=e334]:
+            - text: Email
+            - generic [ref=e335]: "*"
+          - textbox "Email *" [ref=e337]:
+            - /placeholder: ""
+        - button "Contact Us" [ref=e339] [cursor=pointer]
+      - generic [ref=e340]:
+        - generic [ref=e341]: lift. tone. burn.
+        - list [ref=e342]:
+          - listitem [ref=e343]:
+            - link [ref=e344] [cursor=pointer]:
+              - /url: https://www.instagram.com/pure_barre?amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+              - img [ref=e345]
+          - listitem [ref=e347]:
+            - link [ref=e348] [cursor=pointer]:
+              - /url: https://www.facebook.com/purebarre?amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+              - img [ref=e349]
+          - listitem [ref=e351]:
+            - link [ref=e352] [cursor=pointer]:
+              - /url: https://twitter.com/pure_barre?amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+              - img [ref=e353]
+          - listitem [ref=e355]:
+            - link [ref=e356] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/pure-barre/?amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+              - img [ref=e357]
+          - listitem [ref=e359]:
+            - link [ref=e360] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/PureBarreCompany?amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+              - img [ref=e361]
+          - listitem [ref=e363]:
+            - link [ref=e364] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@pure_barre?lang=en&amp_device_id=MoYUF5DiZsdcN-u1bdHkqN
+              - img [ref=e365]
+    - navigation "primary footer navigation" [ref=e367]:
+      - generic [ref=e368]:
+        - navigation "Navigation Menu" [ref=e371]:
+          - menu [ref=e372]:
+            - menuitem
+            - menu [ref=e373]:
+              - menuitem "About" [ref=e374] [cursor=pointer]
+              - menuitem "Franchise" [ref=e375] [cursor=pointer]
+              - menuitem "International" [ref=e376] [cursor=pointer]
+              - menuitem "Careers" [ref=e377] [cursor=pointer]
+            - menuitem
+            - menu [ref=e378]:
+              - menuitem "Gift Cards" [ref=e379] [cursor=pointer]
+              - menuitem "Blog" [ref=e380] [cursor=pointer]
+              - menuitem "Press" [ref=e381] [cursor=pointer]
+            - menuitem
+            - menu [ref=e382]:
+              - menuitem "Pure Barre On Demand" [ref=e383] [cursor=pointer]
+              - menuitem "Pure Barre on Apple Watch" [ref=e384] [cursor=pointer]
+              - menuitem "ClassPoints" [ref=e385] [cursor=pointer]
+        - navigation "Navigation Menu" [ref=e388]:
+          - menu [ref=e389]:
+            - menuitem
+            - menu [ref=e390]:
+              - menuitem "Reviewed by Allyant for accessibility" [ref=e391] [cursor=pointer]:
+                - img "Reviewed by Allyant for accessibility" [ref=e392]
+    - navigation "secondary footer navigation" [ref=e393]:
+      - navigation "Navigation Menu" [ref=e396]:
+        - menu [ref=e397]:
+          - menuitem "©2026 Pure Barre"
+          - menuitem "Terms of Use" [ref=e398] [cursor=pointer]
+          - menuitem "Cookie Policy" [ref=e399] [cursor=pointer]
+          - menuitem "Privacy Policy" [ref=e400] [cursor=pointer]
+          - menuitem "California Collection Notice" [ref=e401] [cursor=pointer]
+          - menuitem "Consumer Health Data Privacy Policy" [ref=e402] [cursor=pointer]
+          - menuitem "Your Privacy Choices" [ref=e403] [cursor=pointer]
+  - img
+  - img [ref=e404]
