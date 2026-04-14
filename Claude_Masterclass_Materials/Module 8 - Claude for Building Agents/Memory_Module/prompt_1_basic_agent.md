@@ -9,7 +9,7 @@ Instruction: Create a notebook called "finance_advisor_no_memory.ipynb" with a f
 
 Input:
 - Agent name: "Finance Advisor"
-- Model: gpt-5-mini
+- Model: gpt-5.4-mini
 - Test query 1: "I spent $120 on groceries, $40 on Uber, and $60 on restaurants this week."
 - Test query 2: "My weekly budget is $250. Based on everything I told you so far, where can I cut spending next week?"
 
